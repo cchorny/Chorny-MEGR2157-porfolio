@@ -28,7 +28,18 @@ Where:
 
 ### Initial Design Calculations
 
-[View Hand Calculations](CamScanner%209-10-26%2007.17 (1).pdf)
+![Hand Calculations Page 1](calculations-1.png)
+
+*Free body diagram and calculations used to determine the required bar length.*
+
+![Hand Calculations Page 2](calculations-2.png)
+
+*Von Mises stress conversion and factor of safety calculations.*
+
+![Hand Calculations Page 3](calculations-3.png)
+
+*Comparison of calculated and simulated deflection, along with the effect of a pin-hole stress concentration on the factor of safety.*
+
 
 The cross-sectional area was calculated using the diameter of the bar.
 
@@ -206,11 +217,6 @@ The revised design had a factor of safety against yielding of approximately 26.7
 | Maximum displacement (in) | 0.00900 | 0.009008 |
 | Factor of safety against yielding | 18.49 | 26.75 |
 
-### Hand Calculations
-
-The analytical calculations used to determine the required bar dimensions were completed by hand and compared with the results obtained from SOLIDWORKS simulation.
-
-[View Hand Calculations](CamScanner%209-10-26%2007.17.pdf)
 
 ## Decide
 
@@ -231,9 +237,7 @@ A parametric 6061-T6 aluminum bar was successfully designed and evaluated using 
 
 One of the most difficult parts of this assignment was getting the parametric design to update correctly. When I changed the diameter from 0.50 in to 0.60 in, the calculated length also changed, but the actual dimensions of the model did not initially update the way I expected them to.
 
-I also ran into an issue with the applied force because it was still associated with the previous geometry. This caused some of the initial simulation results to be incorrect. I had to go back through the equations, dimensions, and simulation setup to figure out what was causing the problem.
-
-After correcting the dimensions and the applied load, I was able to obtain results that were consistent with the analytical calculations.
+I also ran into an issue with the applied force because it was still associated with the previous geometry. This caused some of the initial simulation results to be incorrect. I had to go back through the equations, dimensions, and simulation setup to figure out what was causing the problem. After correcting the dimensions and the applied load, I was able to obtain results that were consistent with the analytical calculations.
 
 What I learned from this assignment was that changing a global variable does not necessarily mean everything in the model will update correctly. It's important to make sure the actual dimensions are linked to the equations and that the loads and boundary conditions are still applied correctly after making changes. Although this took longer than I expected, it helped me better understand parametric modeling and how useful it can be when making design changes.
 
