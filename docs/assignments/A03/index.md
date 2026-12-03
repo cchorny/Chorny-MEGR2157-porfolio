@@ -28,7 +28,7 @@ Where:
 
 ### Initial Design Calculations
 
-[View Hand Calculations](CamScanner%209-10-26%2007.17.pdf)
+[View Hand Calculations](CamScanner%209-10-26%2007.17 (1).pdf)
 
 The cross-sectional area was calculated using the diameter of the bar.
 
