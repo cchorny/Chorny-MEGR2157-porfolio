@@ -33,7 +33,7 @@ I selected an ANSI B drawing sheet and used the front view as the starting point
 
 I then used the projected view tool to create the top view, right-side view and isometric view.
 
-![Initial engineering drawing](A6_1.webp)
+![Initial engineering drawing](A6_1.png)
 
 *Figure 1: Initial multiview drawing with the main bracket dimensions and original isometric orientation.*
 
@@ -49,7 +49,7 @@ To improve the drawing, I returned to the SolidWorks part and created a custom v
 
 I then replaced the original isometric view with the custom angled view and adjusted the spacing between the drawing views.
 
-![Updated engineering drawing](A6_2.webp)
+![Updated engineering drawing](A6_2.png)
 
 *Figure 2: Updated drawing layout with additional dimensions and a custom angled view showing the cylindrical strap support.*
 
@@ -115,7 +115,7 @@ After completing the dimensions and adjusting the drawing views, I filled in the
 
 I also included the general tolerance block and identified the drawing as using third-angle projection.
 
-![Final engineering drawing](A6_3.webp)
+![Final engineering drawing](A6_3.png)
 
 *Figure 3: Final engineering drawing of the T-beam support bracket, including the front, top, right-side and custom angled views, dimensions, general tolerances and title block.*
 
