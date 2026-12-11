@@ -1,8 +1,5 @@
 
-# A05 – Design for Strength and Stiffness I
-
-**Name:** Chris Chorny  
-**Course:** MEGR 2156
+# A05 – Bracket Design 
 
 ## Introduction
 
